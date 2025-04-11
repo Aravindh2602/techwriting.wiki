@@ -9,4 +9,4 @@ Topic | Instruction | Rating | episodes
  Kaada | Aruvi's Best friend who is about to leave his existing company since he is one his notice period and ready to kick start as career as UI/UX designer | 4.75 | 2
 ![](Guyslaughingimg.jpeg)
 # Support 3
-mailto:aravindhravichandran2602@gmail.com
+mailto: yoyoaravindh26@gmail.com
