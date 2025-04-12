@@ -13,7 +13,14 @@ This is the first paragraph where the contents looks like.
 
 **Aruvi and Kaada:**  
 
-![two guys laughing](https://github.com/Aravindh2602/techwriting/blob/main/Guyslaughingimg.jpeg)
+![two guys laughing](https://github.com/Aravindh2602/techwriting/blob/main/Guyslaughingimg.jpeg)  
+# Video   
+Here is the video clip of two guys laughing 
+<div align="left">  
+<a href="https://www.youtube.com/watch?v=79t_gmfue54">
+<img src="https://img.youtube.com/vi/79t_gmfue54/0.jpg" style="width:100%;">
+</a>
+</div>
 
 # Support 
 mail to: yoyoaravindh26@gmail.com
