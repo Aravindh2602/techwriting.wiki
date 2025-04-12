@@ -1,5 +1,6 @@
 # Table of Conent  
 1. [Support](#support)
+2. [Character infos](#character-infos)
 # Introduction 
 
 This is the first paragraph where the contents looks like.
