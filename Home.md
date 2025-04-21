@@ -1,4 +1,4 @@
-# Table of Conent  
+# Table of Content  
 1. [Support](#support)
 2. [Character infos](#character-infos)
 # Introduction 
